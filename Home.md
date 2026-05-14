@@ -5,7 +5,7 @@
 Em sistemas convencionais, é comum encontrar "Modelos de Domínio Anêmicos", onde as classes são apenas sacos de dados e a lógica de negócio fica espalhada em Services gigantes. Para este projeto, optamos por um **Modelo de Domínio Rico**, conforme exigido pelos requisitos de encapsulamento de regras de negócio.
 
 ### 🧠 Análise e Estratégia
-Adotamos os princípios do **DDD (Domain-Driven Design)** para garantir que o objeto de negócio seja o único responsável por sua integridade. 
+Adotei os princípios do **DDD (Domain-Driven Design)** para garantir que o objeto de negócio seja o único responsável por sua integridade. 
 
 **A Coreografia Técnica (Ações Atômicas):**
 Em vez de espalhar `ifs` pelo sistema, centralizei as transições de estado no Domínio. Isso garante que a validação e a mudança de dados ocorram juntas:
