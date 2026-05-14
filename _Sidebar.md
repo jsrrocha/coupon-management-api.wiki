@@ -1,4 +1,4 @@
-### 🏠 [[Home]]
+### 🏠 [[📖 Wiki de Decisões Técnicas]]
 
 ---
 
