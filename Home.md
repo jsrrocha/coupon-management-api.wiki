@@ -24,8 +24,8 @@ Optei por encapsular a validação dentro do método de transição de estado (`
 
 ---
 
-## 🛠️ Itens de Sustentação
-Para que o Domínio Rico acima funcione, implementamos as seguintes diretrizes divididas por pilares técnicos:
+## 🛠️ Decisões Estratégicas e Evolução do Projeto
+A implementação do Domínio Rico foi sustentada por uma série de escolhas técnicas feitas ao longo do desenvolvimento. Abaixo, detalhamos como cada decisão fundamentou a solidez da arquitetura:
 
 ### 🧱 Pilar 1: Modernização e Qualidade
 * [[Flexibilização e Resiliência do Campo status]]
@@ -42,5 +42,7 @@ Para que o Domínio Rico acima funcione, implementamos as seguintes diretrizes d
 * [[Imutabilidade e Encapsulamento: Factories e Construtores vs. Setters]]
 * [[Camadas de Validação: DTO vs. Domínio]]
 * [[Estratégia de Exceções: Hierarquia de Negócio e Padronização]]
+
+
 
 ---
