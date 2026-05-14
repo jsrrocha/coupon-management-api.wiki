@@ -1,4 +1,3 @@
-# Flexibilização e Resiliência do Campo Status
 
 ## 📋 Cenário
 A documentação de referência original (Apidog) define o campo `status` como obrigatório durante a criação de um novo cupom via método **POST**. 
