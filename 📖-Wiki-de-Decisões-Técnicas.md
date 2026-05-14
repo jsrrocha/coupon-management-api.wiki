@@ -44,5 +44,5 @@ A implementação do Domínio Rico foi sustentada por uma série de escolhas té
 
 
 ## 🎯 Conclusão
-> 💡 **🚀 "Construído para evoluir, não apenas para funcionar. Cada decisão técnica reflete o compromisso com a clareza, a testabilidade e a longevidade do software."**
+> 💡 **🚀 Construído para evoluir, não apenas para funcionar. Cada decisão técnica reflete o compromisso com a clareza, a testabilidade e a longevidade do software.**
 ---
