@@ -1,4 +1,3 @@
-# 📖 Wiki de Decisões Técnicas
 
 ## 🏆 Arquitetura Orientada ao Domínio (Rich Domain Model)
 
